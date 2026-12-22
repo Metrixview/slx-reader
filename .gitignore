@@ -1,0 +1,17 @@
+# Sonar logs never go in this repo (privacy: they hold positions; licences of public samples vary)
+*.sl2
+*.sl3
+*.slg
+*.slx
+samples/
+
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.venv/
+venv/
+build/
+dist/
+*.egg-info/

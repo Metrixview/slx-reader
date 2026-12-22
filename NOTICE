@@ -1,0 +1,41 @@
+slx-reader
+Copyright 2026 Metrixview
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+It contains no third-party code (images: see below). The file layouts it reads were worked out
+from public format notes (H. Oppmann, "Navico Sonar Log File Format") and
+checked against the independent open-source readers python-sllib and
+sonarlight, which are not included, linked or required.
+
+Lowrance, Simrad, B&G and Navico are trademarks of their respective owners.
+They are used here only to describe the file formats this software reads.
+This project is not affiliated with or endorsed by them.
+
+docs/img/echogram-primary.png, docs/img/echogram-downscan.png and
+docs/img/track-preview.png are rendered (by examples/) from the file
+example_files/example_sl2_file.sl2 of sonarlight
+(https://github.com/KennethTM/sonarlight, commit df834f0d), which is
+distributed under the MIT License. The sample file itself is not included.
+
+  MIT License
+
+  Copyright (c) 2023 Kenneth Thorø Martinsen
+
+  Permission is hereby granted, free of charge, to any person obtaining a copy
+  of this software and associated documentation files (the "Software"), to deal
+  in the Software without restriction, including without limitation the rights
+  to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+  copies of the Software, and to permit persons to whom the Software is
+  furnished to do so, subject to the following conditions:
+
+  The above copyright notice and this permission notice shall be included in all
+  copies or substantial portions of the Software.
+
+  THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+  IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+  FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+  AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+  LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+  OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+  SOFTWARE.
