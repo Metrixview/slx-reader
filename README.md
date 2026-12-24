@@ -1,5 +1,7 @@
 # slx-reader
 
+[![ci](https://github.com/Metrixview/slx-reader/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Metrixview/slx-reader/actions/workflows/ci.yml)
+
 Read the sonar logs your fishfinder or chartplotter records, and turn them into data you can use.
 
 ![Echogram of the primary channel, rendered by examples/echogram.py](docs/img/echogram-primary.png)
